@@ -1,5 +1,5 @@
 # STATUS: nslp-sdp2027-ie4ml
-Last updated: 2026-12-02. Update this file at the end of every working session.
+Last updated: 2026-12-02. Update this file at the end of every working session. Research details: RESEARCH.md.
 
 ## Task
 - NSLP-SDP 2027 IE4ML (NER first): https://nfdi4ds.github.io/nslp-sdp-2027/docs/ie4ml_shared_task.html
